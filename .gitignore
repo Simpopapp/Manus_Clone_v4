@@ -1,0 +1,32 @@
+# FIX #5: never commit credentials or keys
+.env
+*.env
+.env.*
+!.env.example
+
+# SSH / RSA keys
+.ssh/
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Runtime artifacts
+*.log
+/tmp/
+downloads/
+skills/*.skill
+
+# Editor
+.vscode/
+.idea/
+*.swp
